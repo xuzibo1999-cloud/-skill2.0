@@ -1,0 +1,123 @@
+name: human_ai_academic_writing_zh
+version: 2.0.0
+language: zh-CN-only
+scope: 实验型视觉营销与消费者行为论文的中文人机推演、写作、修订、项目配置治理与执行完整性验证
+generated_at: '2026-08-28'
+compatibility:
+  v1_0_0: not included in this standalone package
+load_policy:
+  new_session: 完整加载
+  same_session: 会话已验证
+  fail_state: 加载不完整
+  execution_states:
+  - 已验证
+  - 部分验证
+  - 已阻断
+  - 未验证
+  verified_requires_evidence: true
+  fail_closed_for_manuscript_writing: true
+rule_priority:
+- 当前用户已锁定规则
+- 当前项目配置
+- 核心规则
+- 协议
+- 模板
+- 语料
+core_modules:
+- 核心规则/研究事实冻结.md
+- 核心规则/主张权限.md
+- 核心规则/理论资格.md
+- 核心规则/论证架构.md
+- 核心规则/引言写作.md
+- 核心规则/理论背景.md
+- 核心规则/主效应与中介.md
+- 核心规则/调节与条件过程.md
+- 核心规则/假设正式化.md
+- 核心规则/研究结果与讨论.md
+- 核心规则/理论贡献.md
+- 核心规则/实践意义与局限.md
+- 核心规则/深度论证与修订.md
+- 核心规则/学术行文审计.md
+protocols:
+- 协议/冻结解冻与版本管理.md
+- 协议/主张证据账本.md
+- 协议/条件过程模型核验.md
+- 协议/文献检索与质量准入.md
+- 协议/APA7与引文绑定.md
+- 协议/任务路由.md
+- 协议/全文回归审计.md
+- 协议/Skill加载验证.md
+- 协议/执行完整性.md
+- 协议/规则重同步.md
+templates:
+- 模板/引文证据矩阵.md
+- 模板/主张边界图.md
+- 模板/构念层级表.md
+- 模板/贡献证据矩阵.md
+- 模板/深度论证审计.md
+- 模板/一页式排兵布阵.md
+- 模板/条件过程核验卡.md
+- 模板/项目配置模板.md
+- 模板/锁定规则账本.md
+- 模板/章节契约.md
+- 模板/Skill加载报告.md
+- 模板/理论角色卡.md
+- 模板/有效规则账本.md
+- 模板/段落论证计划.md
+- 模板/执行记录.md
+- 模板/语义审计.md
+profiles:
+- 项目配置/项目配置说明.md
+- 项目配置/反向原产地效应_包装文字_西藏项目.md
+checks:
+- 检查/冲突审计.md
+- 检查/回归测试.md
+- 检查/Skill加载自检.md
+- 检查/来源映射.md
+- 检查/规则追踪表.md
+- 检查/验证报告.md
+- 检查/执行证据检查.md
+- 检查/违规追踪.md
+- 检查/确定性行文检查.py
+user_docs:
+- README.md
+- 使用指南.md
+- 更新说明.md
+corpus_required:
+- 语料/表情符号案例_优化对话.md
+- 语料/表情符号案例_最终正文.md
+- 语料/表情符号案例_错误语料.md
+- 语料/表情符号案例_决策记录.md
+- 语料/技能开发_决策记录.md
+- 语料/第二版_锁定要求原文.md
+- 语料/第二版_决策记录.md
+corpus_full_source: 语料/表情符号案例_完整对话源.md
+canonical_回归检查_cases:
+- ERR-IIT-001
+- ERR-ENTRY-001
+- ERR-MATCH-001
+- ERR-SYMMETRY-001
+- ERR-LEVEL-001
+- RT09
+- RT10
+- RT14
+- RT15
+- RT16
+- RT17
+- RT18
+- RT19
+- RT20
+- RT21
+- RT22
+- RT23
+- RT24
+- RT25
+dynamic_standards:
+  PROCESS: 使用时从 Andrew F. Hayes 官方网站或官方文档动态核验
+  UTD24: 使用时从 UT Dallas 官方期刊名单动态核验
+  FT50: 使用时核验 Financial Times 当前研究期刊名单
+  AJG: 使用时核验 Chartered ABS 当前 Academic Journal Guide
+  JCR: 使用时核验 Clarivate 当前 Journal Citation Reports
+  APA7: 存在歧义时从 APA Style 官方指南动态核验
+package_mode: standalone-final-clean-cn
+legacy_numbered_runtime_files: false
